@@ -1,4 +1,5 @@
 import Brand from "./Brand";
+import Link from "next/link";
 
 const socials = [
   { label: "Facebook", icon: "f", href: process.env.NEXT_PUBLIC_FACEBOOK_URL || "https://www.facebook.com/", className: "facebook" },
@@ -24,7 +25,7 @@ export default function Footer() {
           </div>
           <div className="footer-column">
             <h4>Explore</h4>
-            <a href="/">Home</a><a href="/about">About us</a><a href="/services">Our services</a><a href="/contact">Contact</a>
+            <Link href="/">Home</Link><a href="/about">About us</a><a href="/services">Our services</a><a href="/contact">Contact</a><Link href="/legal/privacy">Privacy Policy</Link><Link href="/legal/terms">Terms and Conditions</Link><Link href="/support/home">Support</Link>
           </div>
           <div className="footer-column">
             <h4>Customer access</h4>

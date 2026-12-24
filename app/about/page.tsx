@@ -336,7 +336,7 @@ export default function AboutPage() {
           <div className="container">
             <div className="cta">
               <div>
-                <h2>Let's make digital services easier.</h2>
+                <h2>Let&apos;s make digital services easier.</h2>
 
                 <p>
                   Explore our services or contact our team to learn

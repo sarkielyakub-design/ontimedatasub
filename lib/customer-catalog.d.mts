@@ -1,0 +1,11 @@
+export type CustomerPlan = Record<string, unknown>;
+export type AirtimeOperator = { name: string; id: number; prefixes: string[] };
+export function normalizeNigerianPhone(value: string): string;
+export function detectAirtimeNetwork(value: string): AirtimeOperator | null;
+export function dataPlanNetworkId(plan: CustomerPlan): number | null;
+export function dataPlanId(plan: CustomerPlan): number | null;
+export function dataPlanSellingPrice(plan: CustomerPlan): number | null;
+export function classifyDataPlan(plan: CustomerPlan): "Daily" | "Weekly" | "Monthly" | "Night Plans" | "Other Plans";
+export function dataPlanTabs(plans: CustomerPlan[]): string[];
+export function hotDealPlans(plans: CustomerPlan[]): CustomerPlan[];
+export function newIdempotencyKey(): string;

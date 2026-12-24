@@ -1,6 +1,11 @@
 node_modules/
 .next/
+.next*/
 out/
 .env
 .env.local
+.env.*
+!.env.example
 .DS_Store
+.next-phase3/
+*.tsbuildinfo

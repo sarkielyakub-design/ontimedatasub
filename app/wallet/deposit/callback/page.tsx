@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Link from "next/link";
 import { api } from "@/lib/api";
 
 const PENDING_REFERENCE_KEY = "ontime-pending-deposit-reference";
@@ -77,13 +78,8 @@ export default function DepositCallback() {
 
     try {
       const response = await api<VerifyResponse>(
-        "/monnify/deposit/verify",
-        {
-          method: "POST",
-          body: JSON.stringify({
-            payment_reference: reference
-          })
-        },
+        `/wallet/deposits/${encodeURIComponent(reference)}/verify`,
+        { method: "POST" },
         token
       );
 
@@ -240,7 +236,7 @@ export default function DepositCallback() {
             Open customer dashboard
           </a>
 
-          <a
+          <Link
             href="/"
             style={{
               display: "block",
@@ -251,7 +247,7 @@ export default function DepositCallback() {
             }}
           >
             Return to home
-          </a>
+          </Link>
         </div>
       </section>
     </main>

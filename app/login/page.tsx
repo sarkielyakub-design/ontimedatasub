@@ -1,2 +1,2 @@
-import AuthForm from "@/components/AuthForm";
-export default function LoginPage(){return <AuthForm mode="login"/>}
+import CustomerAuth from "@/components/CustomerAuth";
+export default function LoginPage(){return <CustomerAuth/>}

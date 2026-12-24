@@ -1,6 +1,8 @@
 import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
 import "./globals.css";
+import { FloatingSupport } from "@/components/Communications";
+import LiveNotifications from "@/components/LiveNotifications";
 
 export const metadata: Metadata = {
   title: "ONTIME SUBDATA LTD | Everyday Digital Services",
@@ -20,7 +22,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body>{children}</body>
+      <body>{children}<FloatingSupport /><LiveNotifications /></body>
     </html>
   );
 }
